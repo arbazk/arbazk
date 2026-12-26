@@ -4,7 +4,8 @@ I'm a senior full-stack engineer with 6+ years of experience in React, Next.js, 
 
 ## Projects
 
-- **[CV Builder](https://github.com/arbazk/cv-builder):** write a CV once, see it live in three designs, match it to a job ad, and share it with a link. React, Node.js, Express and MongoDB. One command starts a demo on your computer.
+- **[Portfolio](https://arbazk.github.io/):** my work, with five small demos to try in the browser. React and TypeScript.
+- **[CV Builder](https://github.com/arbazk/cv-builder):** write a CV once, copy it for each job, match it to a job ad, and download a PDF that hiring software can read. TypeScript, React, Node.js, Express and MongoDB. One command starts a demo on your computer.
 - **[A fix submitted to WordPress's editor](https://github.com/WordPress/gutenberg/pull/89105):** stops the page preview from covering the page list on tablet screens. Waiting for review.
 
 ## Where I've worked
